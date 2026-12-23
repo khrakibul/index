@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Khandaker Rakibul Hasan - M.Sc. Student, Teaching Assistant and Researcher in Artificial Intelligence, Computer Vision and Medical Image Processing.">
+          content="Khandaker Rakibul Hasan - M.Sc. Student, Teaching Assistant, Research Assistant (UGC Project) and Researcher in Artificial Intelligence, Computer Vision and Medical Image Processing.">
 
     <meta name="author" content="Khandaker Rakibul Hasan">
 
@@ -445,12 +445,18 @@ section {
    EXPERIENCE
 ========================================================= */
 
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+}
+
 .experience-card {
     background: white;
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 30px;
-    max-width: 900px;
 }
 
 .experience-header {
@@ -973,9 +979,9 @@ footer p {
 
             <p class="hero-description">
                 M.Sc. Student in Computer Science & Engineering at DUET,
-                Teaching Assistant, and researcher working in
-                Artificial Intelligence, Computer Vision, Deep Learning,
-                and Medical Image Processing.
+                Teaching Assistant, Research Assistant (UGC Project), and
+                researcher working in Artificial Intelligence, Computer
+                Vision, Deep Learning, and Medical Image Processing.
             </p>
 
             <p class="hero-location">
@@ -1046,7 +1052,9 @@ footer p {
                     Dhaka University of Engineering & Technology (DUET),
                     Gazipur, Bangladesh, where I have completed all
                     theoretical coursework and am on track to graduate
-                    before August 2027.
+                    before August 2027. I also serve as a
+                    <strong>Research Assistant under my supervisor's UGC
+                    funded project</strong>.
                 </p>
 
                 <p>
@@ -1250,422 +1258,18 @@ footer p {
             <div class="section-line"></div>
         </div>
 
-        <div class="experience-card">
+        <div class="experience-list">
 
-            <div class="experience-header">
+            <div class="experience-card">
 
-                <div class="experience-icon">
-                    <i class="fas fa-chalkboard-teacher"></i>
-                </div>
+                <div class="experience-header">
 
-                <div>
-                    <h3>Teaching Assistant</h3>
-                    <h4>
-                        Department of Computer Science & Engineering, DUET
-                    </h4>
-                    <div class="experience-date">
-                        Gazipur, Bangladesh
+                    <div class="experience-icon">
+                        <i class="fas fa-flask"></i>
                     </div>
-                </div>
 
-            </div>
-
-            <div class="experience-description">
-                Supporting academic activities, student learning,
-                laboratory work, and course-related responsibilities
-                within the Department of Computer Science and Engineering.
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     PUBLICATIONS
-========================================================= -->
-
-<section class="section" id="publications">
-
-    <div class="container">
-
-        <div class="section-header">
-            <div class="section-label">Research Output</div>
-            <h2 class="section-title">Publications</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <div class="publications">
-
-            <!-- Publication 1 -->
-            <article class="publication">
-
-                <div class="publication-number">
-                    PUBLICATION 01
-                </div>
-
-                <h3>
-                    Enhancing Polyp Segmentation in Endoscopic Images
-                    Using Attention-Enhanced U-Nets
-                </h3>
-
-                <p class="publication-authors">
-                    Khandaker Rakibul Hasan et al.
-                </p>
-
-                <p class="publication-venue">
-                    IEEE International Conference on Computer and
-                    Information Technology (ICCIT 2025)
-                </p>
-
-                <div class="tags">
-                    <span class="tag">IEEE Xplore</span>
-                    <span class="tag">Medical Image Segmentation</span>
-                    <span class="tag">Deep Learning</span>
-                    <span class="tag">U-Net</span>
-                </div>
-
-                <a class="doi"
-                   href="https://doi.org/10.1109/ICCIT68739.2025.11490450"
-                   target="_blank">
-                    <i class="fas fa-external-link-alt"></i>
-                    View Publication / DOI
-                </a>
-
-            </article>
-
-            <!-- Publication 2 -->
-            <article class="publication">
-
-                <div class="publication-number">
-                    PUBLICATION 02
-                </div>
-
-                <h3>
-                    Skin Disease Classification Using Deep Learning:
-                    A Comparative Study of ResNet50 and EfficientNet-B0
-                </h3>
-
-                <p class="publication-authors">
-                    Khandaker Rakibul Hasan et al.
-                </p>
-
-                <p class="publication-venue">
-                    IEEE International Conference on Electrical,
-                    Computer and Communication Technologies (ICECTE 2026)
-                </p>
-
-                <div class="tags">
-                    <span class="tag">IEEE Xplore</span>
-                    <span class="tag">Medical Image Classification</span>
-                    <span class="tag">ResNet50</span>
-                    <span class="tag">EfficientNet-B0</span>
-                </div>
-
-                <a class="doi"
-                   href="https://doi.org/10.1109/ICECTE69292.2026.11429374"
-                   target="_blank">
-                    <i class="fas fa-external-link-alt"></i>
-                    View Publication / DOI
-                </a>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     PROJECTS
-========================================================= -->
-
-<section class="section" id="projects">
-
-    <div class="container">
-
-        <div class="section-header">
-            <div class="section-label">Selected Work</div>
-            <h2 class="section-title">Projects</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <div class="project-grid">
-
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-microscope"></i>
-                </div>
-                <h3>Uncertainty-Aware Medical Segmentation & Reporting</h3>
-                <p>
-                    An academic research pipeline integrating MedSAM
-                    segmentation, contour overlays, morphological metrics,
-                    and entropy-based reliability thresholds to generate
-                    structured clinical research reports.
-                </p>
-                <div class="project-tech">
-                    <span>PyTorch</span>
-                    <span>MedSAM</span>
-                    <span>OpenCV</span>
-                    <span>MONAI</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-ruler-combined"></i>
-                </div>
-                <h3>Polyp Size Estimation Pipeline</h3>
-                <p>
-                    Multi-variant estimation pipeline on the PICCOLO dataset
-                    combining frozen EfficientNet-B2 features, PCA
-                    dimensionality reduction, geometric mask descriptors,
-                    and Ridge regression.
-                </p>
-                <div class="project-tech">
-                    <span>EfficientNet-B2</span>
-                    <span>scikit-learn</span>
-                    <span>PCA</span>
-                    <span>Python</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-brain"></i>
-                </div>
-                <h3>2D MRI Brain Tumor Segmentation & Detection</h3>
-                <p>
-                    Hybrid deep learning framework combining U-Net and
-                    Faster R-CNN with Grad-CAM explainability, evaluated
-                    using Dice, IoU, and mAP metrics.
-                </p>
-                <div class="project-tech">
-                    <span>U-Net</span>
-                    <span>Faster R-CNN</span>
-                    <span>Grad-CAM</span>
-                    <span>PyTorch</span>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-icon">
-                    <i class="fas fa-cubes"></i>
-                </div>
-                <h3>Attention-Augmented Polyp Segmentation</h3>
-                <p>
-                    Systematic benchmark of ResNet34-backed U-Net models
-                    enhanced with SE, ECA, CBAM, and SA attention modules,
-                    complete with Grad-CAM inspection and FPS benchmarking.
-                </p>
-                <div class="project-tech">
-                    <span>SMP</span>
-                    <span>Attention Modules</span>
-                    <span>Grad-CAM</span>
-                    <span>CUDA</span>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     ACHIEVEMENTS
-========================================================= -->
-
-<section class="section" id="achievements">
-
-    <div class="container">
-
-        <div class="section-header">
-            <div class="section-label">Honors & Awards</div>
-            <h2 class="section-title">Achievements</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <div class="achievement-grid">
-
-            <div class="achievement">
-                <i class="fas fa-medal"></i>
-                <h3>Gold Medalist</h3>
-                <p>
-                    Secured First Class First position in the B.Sc. in
-                    Computer Science & Engineering batch at DUET.
-                </p>
-            </div>
-
-            <div class="achievement">
-                <i class="fas fa-award"></i>
-                <h3>Dean's Award (3×)</h3>
-                <p>
-                    Awarded the Dean's Award for Academic Excellence
-                    three times during undergraduate studies at DUET.
-                </p>
-            </div>
-
-            <div class="achievement">
-                <i class="fas fa-book-open"></i>
-                <h3>IEEE Xplore Author</h3>
-                <p>
-                    Published peer-reviewed research in medical image
-                    segmentation and classification at ICCIT 2025 and ICECTE 2026.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     SKILLS
-========================================================= -->
-
-<section class="section" id="skills">
-
-    <div class="container">
-
-        <div class="section-header">
-            <div class="section-label">Technical Toolkit</div>
-            <h2 class="section-title">Skills</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <div class="skills-container">
-
-            <div class="skill-box">
-                <h3>Machine Learning & Vision</h3>
-                <div class="skill-list">
-                    <span class="skill">PyTorch</span>
-                    <span class="skill">MONAI</span>
-                    <span class="skill">segmentation_models_pytorch</span>
-                    <span class="skill">OpenCV</span>
-                    <span class="skill">scikit-learn</span>
-                    <span class="skill">scikit-image</span>
-                    <span class="skill">Grad-CAM</span>
-                </div>
-            </div>
-
-            <div class="skill-box">
-                <h3>Programming & Tools</h3>
-                <div class="skill-list">
-                    <span class="skill">Python</span>
-                    <span class="skill">NumPy</span>
-                    <span class="skill">Pandas</span>
-                    <span class="skill">Matplotlib</span>
-                    <span class="skill">SciPy</span>
-                    <span class="skill">Kaggle GPU / CUDA</span>
-                    <span class="skill">HTML / CSS</span>
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     CONTACT
-========================================================= -->
-
-<section class="section contact" id="contact">
-
-    <div class="container">
-
-        <div class="section-header">
-            <div class="section-label">Get In Touch</div>
-            <h2 class="section-title">Contact</h2>
-            <div class="section-line"></div>
-        </div>
-
-        <p class="contact-text">
-            I am open to research collaborations, academic discussions,
-            and opportunities in Artificial Intelligence, Computer Vision,
-            and Medical Image Analysis. Feel free to reach out.
-        </p>
-
-        <div class="contact-links">
-
-            <a href="mailto:your.email@example.com" class="contact-btn">
-                <i class="fas fa-envelope"></i>
-                Email Me
-            </a>
-
-            <a href="https://www.linkedin.com/in/khandaker-rakibul-hasan-9b021116a/"
-               class="contact-btn"
-               target="_blank">
-                <i class="fab fa-linkedin"></i>
-                LinkedIn
-            </a>
-
-            <a href="CV_L.pdf"
-               class="contact-btn"
-               target="_blank">
-                <i class="fas fa-file-pdf"></i>
-                Download CV
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- =========================================================
-     FOOTER
-========================================================= -->
-
-<footer>
-
-    <div class="container">
-
-        <div class="social-links">
-            <a href="https://www.linkedin.com/in/khandaker-rakibul-hasan-9b021116a/"
-               target="_blank"
-               aria-label="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="mailto:your.email@example.com" aria-label="Email">
-                <i class="fas fa-envelope"></i>
-            </a>
-        </div>
-
-        <p>
-            &copy; 2026 Khandaker Rakibul Hasan. All rights reserved.
-        </p>
-
-    </div>
-
-</footer>
-
-
-<script>
-    const menuBtn = document.getElementById("menuBtn");
-    const navMenu = document.getElementById("navMenu");
-
-    menuBtn.addEventListener("click", () => {
-        navMenu.classList.toggle("active");
-    });
-
-    document.querySelectorAll(".nav-menu a").forEach(link => {
-        link.addEventListener("click", () => {
-            navMenu.classList.remove("active");
-        });
-    });
-</script>
-
-</body>
-</html>
+                    <div>
+                        <h3>Research Assistant (UGC Project)</h3>
+                        <h4>
+                            Under Thesis Supervisor · Department of Computer
+                            Science & Engineering, DUET
